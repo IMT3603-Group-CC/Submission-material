@@ -253,8 +253,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnivalPlayerController.cpp |  |  |  |  |  |  |
-| ChaosCarnivalPlayerController.h |  |  |  |  |  |  |
+| ChaosCarnivalPlayerController.cpp |  |  |  |  | 1 |  |
+| ChaosCarnivalPlayerController.h |  |  |  |  | 1 |  |
 | PlayerCharacterAnimComponent.cpp |  |  |  |  |  |  |
 | PlayerCharacterAnimComponent.h |  |  |  |  |  |  |
 
