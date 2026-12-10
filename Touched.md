@@ -151,7 +151,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| CrackableSafe.cpp |  |  |  |  |1  |  |
+| CrackableSafe.cpp |  |  |  |  | 1 |  |
 | CrackableSafe.h |  |  |  |  | 1 |  |
 | SafeCrackingPawn.cpp |  |  |  |  | 1 |  |
 | SafeCrackingPawn.h |  |  |  |  | 1 |  |
@@ -341,7 +341,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | TurnManagerItems.cpp |  |  |  |  |  |  |
 | TurnManagerPlayers.cpp |  |  |  |  |  |  |
 | TurnManagerSlot.cpp |  |  |  |  |  |  |
-| TurnManagerTiles.cpp |  |  |  |  |  |  |
+| TurnManagerTiles.cpp |  |  | 1 |  | 1 |  |
 
 ### TurnSystem/Testing
 
@@ -349,8 +349,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 |---|---|---|---|---|---|---|
 | BoardPathDirectionTest.cpp |  |  |  |  |  |  |
 | BoardPlayerCountTest.cpp |  |  |  |  |  |  |
-| BoardPortalTest.cpp |  |  |  |  |  |  |
-| BoardTileMovementTest.cpp |  |  |  |  |  |  |
+| BoardPortalTest.cpp |  |  |  |  | 1 |  |
+| BoardTileMovementTest.cpp |  |  |  |  | 1 |  |
 | ItemTestBoard.h |  |  |  |  |  |  |
 | ItemUseTest.cpp |  |  |  |  |  |  |
 | MinigameCurtainTest.cpp |  |  |  |  |  |  |
