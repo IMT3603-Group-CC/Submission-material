@@ -152,7 +152,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
 | CrackableSafe.cpp |  |  |  |  |1  |  |
-| CrackableSafe.h |  |  |  |  |  | 1 |
+| CrackableSafe.h |  |  |  |  | 1 |  |
 | SafeCrackingPawn.cpp |  |  |  |  | 1 |  |
 | SafeCrackingPawn.h |  |  |  |  | 1 |  |
 | SafeCrackingWidget.cpp |  |  |  |  | 1 |  |
