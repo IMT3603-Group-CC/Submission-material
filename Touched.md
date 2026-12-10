@@ -24,6 +24,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | ShopTransactionComponent.cpp |  |  |  |  |  |  |
 | ShopTransactionComponent.h |  |  |  |  |  |  |
 
+
 ### Audio
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
@@ -32,6 +33,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | BoardMusicComponent.h |  |  |  |  |  |  |
 | MusicSettingsLibrary.cpp |  |  |  |  |  |  |
 | MusicSettingsLibrary.h |  |  |  |  |  |  |
+| GameSounds.cpp |  |  |  |  |  |  |
+| GameSounds.h |  |  |  |  |  |  |
 
 ### Core
 
@@ -41,6 +44,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | ChaosCarnivalGameModeBase.h |  |  |  |  |  |  |
 | ChaosCarnivalGameState.cpp |  |  |  |  |  |  |
 | ChaosCarnivalGameState.h |  |  |  |  |  |  |
+| ChaosCarnival.cpp |  |  |  |  |  |  |
+| ChaosCarnival.h |  |  |  |  |  |  |
 
 ### Debug
 
@@ -72,6 +77,10 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | UtilityItemDefinition.h |  |  |  |  |  |  |
 | WeaponItemDefinition.cpp |  |  |  |  |  |  |
 | WeaponItemDefinition.h |  |  |  |  |  |  |
+| ItemActionComponent.cpp |  |  |  |  |  |  |
+| ItemActionComponent.h |  |  |  |  |  |  |
+| TrapMarker.cpp |  |  |  |  |  |  |
+| TrapMarker.h |  |  |  |  |  |  |
 
 ### Microphone
 
@@ -142,21 +151,21 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| CrackableSafe.cpp |  |  |  |  |  |  |
-| CrackableSafe.h |  |  |  |  |  |  |
-| SafeCrackingPawn.cpp |  |  |  |  |  |  |
-| SafeCrackingPawn.h |  |  |  |  |  |  |
-| SafeCrackingWidget.cpp |  |  |  |  |  |  |
-| SafeCrackingWidget.h |  |  |  |  |  |  |
-| SafeRaceGameMode.cpp |  |  |  |  |  |  |
-| SafeRaceGameMode.h |  |  |  |  |  |  |
-| SafeRaceManager.cpp |  |  |  |  |  |  |
-| SafeRaceManager.h |  |  |  |  |  |  |
-| SafeRacePIETest.cpp |  |  |  |  |  |  |
-| SafeRaceTest.cpp |  |  |  |  |  |  |
-| SafeRaceTypes.h |  |  |  |  |  |  |
-| SafeSecret.cpp |  |  |  |  |  |  |
-| SafeSecret.h |  |  |  |  |  |  |
+| CrackableSafe.cpp |  |  |  |  |1  |  |
+| CrackableSafe.h |  |  |  |  |  | 1 |
+| SafeCrackingPawn.cpp |  |  |  |  | 1 |  |
+| SafeCrackingPawn.h |  |  |  |  | 1 |  |
+| SafeCrackingWidget.cpp |  |  |  |  | 1 |  |
+| SafeCrackingWidget.h |  |  |  |  | 1 |  |
+| SafeRaceGameMode.cpp |  |  |  |  | 1 |  |
+| SafeRaceGameMode.h |  |  |  |  | 1 |  |
+| SafeRaceManager.cpp |  |  |  |  | 1 |  |
+| SafeRaceManager.h |  |  |  |  | 1 |  |
+| SafeRacePIETest.cpp |  |  |  |  | 1 |  |
+| SafeRaceTest.cpp |  |  |  |  | 1 |  |
+| SafeRaceTypes.h |  |  |  |  | 1 |  |
+| SafeSecret.cpp |  |  |  |  | 1 |  |
+| SafeSecret.h |  |  |  |  | 1 |  |
 
 ### Minigames/ShrinkingCarousel
 
@@ -173,13 +182,28 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | ShrinkingCarouselMinigame.cpp |  |  |  |  |  |  |
 | ShrinkingCarouselMinigame.h |  |  |  |  |  |  |
 
+### Monsters
+
+| File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
+|---|---|---|---|---|---|---|
+| BoardMonster.cpp |  |  |  |  | 1 |  |
+| BoardMonster.h |  |  |  |  | 1 |  |
+| BoardMonsterManager.cpp |  |  |  |  | 1 |  |
+| BoardMonsterManager.h |  |  |  |  | 1 |  |
+| Gallowgrin.cpp |  |  |  |  | 1 |  |
+| Knellmare.cpp |  |  |  |  | 1 |  |
+| MonsterSpawnCamera.cpp |  |  |  |  | 1 |  |
+| MonsterSpawnCamera.h |  |  |  |  | 1 |  |
+| Thornmantle.cpp |  |  |  |  | 1 |  |
+
+
 ### Movement
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| BoardPawnMovementComponent.cpp |  |  |  |  |  |  |
-| BoardPawnMovementComponent.h |  |  |  |  |  |  |
-| BoardPortalAnimation.cpp |  |  |  |  |  |  |
+| BoardPawnMovementComponent.cpp |  |  |  |  | 1 |  |
+| BoardPawnMovementComponent.h |  |  |  |  | 1 |  |
+| BoardPortalAnimation.cpp |  |  |  |  | 1 |  |
 
 ### Movement/SlotMachine
 
@@ -299,8 +323,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| TileManager.cpp |  |  |  |  |  |  |
-| TileManager.h |  |  |  |  |  |  |
+| TileManager.cpp |  |  |  |  | 1 |  |
+| TileManager.h |  |  |  |  | 1 |  |
 
 ### TurnSystem
 
@@ -434,13 +458,13 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ci.yml |  |  |  |  |  |  |
+| ci.yml |  |  |  |  | 1 |  |
 
 ### scripts/ci
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| check_repository.py |  |  |  |  |  |  |
+| check_repository.py |  |  |  |  | 1 |  |
 
 ### scripts/package
 
