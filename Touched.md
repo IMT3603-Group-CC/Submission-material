@@ -316,8 +316,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | ChaosShopWidget.h |  |  |  |  |  |  |
 | ShopCamera.cpp |  |  |  |  |  |  |
 | ShopCamera.h |  |  |  |  |  |  |
-| ShopTile.cpp |  |  |  |  |  |  |
-| ShopTile.h |  |  |  |  |  |  |
+| ShopTile.cpp |  |  |  |  | N |  |
+| ShopTile.h |  |  |  |  | N |  |
 
 ### Tiles
 
@@ -383,8 +383,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | ItemIcon.h |  |  |  |  |  |  |
 | PlayerCardWidget.cpp |  |  |  |  |  |  |
 | PlayerCardWidget.h |  |  |  |  |  |  |
-| ResultWidget.cpp |  |  |  |  |  |  |
-| ResultWidget.h |  |  |  |  |  |  |
+| ResultWidget.cpp |  |  |  |  | 1 |  |
+| ResultWidget.h |  |  |  |  | 1 |  |
 
 ### UI/ItemUse
 
