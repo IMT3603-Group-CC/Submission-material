@@ -21,8 +21,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
 | ChaosCarnival.Build.cs |  | Touched | |  |  |  |
-| ShopTransactionComponent.cpp |  |  |  |  |  |  |
-| ShopTransactionComponent.h |  |  |  |  |  |  |
+| ShopTransactionComponent.cpp |  | Touched |  |  |  |  |
+| ShopTransactionComponent.h |  | Touched |  |  |  |  |
 
 
 ### Audio
@@ -40,10 +40,10 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnivalGameModeBase.cpp |  |  |  |  |  |  |
-| ChaosCarnivalGameModeBase.h |  |  |  |  |  |  |
-| ChaosCarnivalGameState.cpp |  |  |  |  |  |  |
-| ChaosCarnivalGameState.h |  |  |  |  |  |  |
+| ChaosCarnivalGameModeBase.cpp |  | Some |  |  |  |  |
+| ChaosCarnivalGameModeBase.h |  | Some |  |  |  |  |
+| ChaosCarnivalGameState.cpp |  | Some/Most |  |  |  |  |
+| ChaosCarnivalGameState.h |  | Some/Most |  |  |  |  |
 | ChaosCarnival.cpp |  |  |  |  |  |  |
 | ChaosCarnival.h |  |  |  |  |  |  |
 
@@ -212,7 +212,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | SlotSymbolTypes.cpp |  |  |  |  |  |  |
 | SlotSymbolTypes.h |  |  |  |  |  |  |
 | slotMachineMechanic.cpp |  |  |  |  |  |  |
-| slotMachineMechanic.h |  |  |  |  |  |  |
+| slotMachineMechanic.h |  | Touched |  |  |  |  |
 
 ### Multiplayer
 
@@ -262,9 +262,9 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| DamageInfo.h |  |  |  |  |  |  |
-| HealthComponent.cpp |  |  |  |  |  |  |
-| HealthComponent.h |  |  |  |  |  |  |
+| DamageInfo.h |  | All |  |  |  |  |
+| HealthComponent.cpp |  | All |  |  |  |  |
+| HealthComponent.h |  | All |  |  |  |  |
 
 ### Player/PlayerResources
 
@@ -330,7 +330,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| BoardPathTypes.cpp |  |  |  |  |  |  |
+| BoardPathTypes.cpp |  | Some/Half |  |  |  |  |
 | BoardPathTypes.h |  |  |  |  |  |  |
 | SlotChoiceTypes.cpp |  |  |  |  |  |  |
 | SlotChoiceTypes.h |  |  |  |  |  |  |
@@ -340,7 +340,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | TurnManagerItemEffects.cpp |  |  |  |  |  |  |
 | TurnManagerItems.cpp |  |  |  |  |  |  |
 | TurnManagerPlayers.cpp |  |  |  |  |  |  |
-| TurnManagerSlot.cpp |  |  |  |  |  |  |
+| TurnManagerSlot.cpp |  | Half/Some |  |  |  |  |
 | TurnManagerTiles.cpp |  |  | 1 |  | 1 |  |
 
 ### TurnSystem/Testing
