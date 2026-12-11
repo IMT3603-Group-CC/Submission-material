@@ -42,8 +42,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 |---|---|---|---|---|---|---|
 | ChaosCarnivalGameModeBase.cpp |  | Some |  |  |  |  |
 | ChaosCarnivalGameModeBase.h |  | Some |  |  |  |  |
-| ChaosCarnivalGameState.cpp |  | Some/Most |  |  |  |  |
-| ChaosCarnivalGameState.h |  | Some/Most |  |  |  |  |
+| ChaosCarnivalGameState.cpp |  | Half/Most |  |  |  |  |
+| ChaosCarnivalGameState.h |  | Half/Most |  |  |  |  |
 | ChaosCarnival.cpp |  |  |  |  |  |  |
 | ChaosCarnival.h |  |  |  |  |  |  |
 
