@@ -51,8 +51,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| JokerCardTestPickup.cpp |  |  |  |  |  |  |
-| JokerCardTestPickup.h |  |  |  |  |  |  |
+| JokerCardTestPickup.cpp |  | All |  |  |  |  |
+| JokerCardTestPickup.h |  | All |  |  |  |  |
 | TestMinigame.cpp |  |  |  |  |  |  |
 | TestMinigame.h |  |  |  |  |  |  |
 
