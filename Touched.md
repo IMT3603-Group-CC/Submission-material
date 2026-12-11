@@ -20,7 +20,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnival.Build.cs |  |  |  |  |  |  |
+| ChaosCarnival.Build.cs |  |  | Touched |  |  |  |
 | ShopTransactionComponent.cpp |  |  |  |  |  |  |
 | ShopTransactionComponent.h |  |  |  |  |  |  |
 
