@@ -29,12 +29,14 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| BoardMusicComponent.cpp |  |  |  |  |  |  |
-| BoardMusicComponent.h |  |  |  |  |  |  |
-| MusicSettingsLibrary.cpp |  |  |  |  |  |  |
-| MusicSettingsLibrary.h |  |  |  |  |  |  |
-| GameSounds.cpp |  |  |  |  |  |  |
-| GameSounds.h |  |  |  |  |  |  |
+| BoardMusicComponent.cpp |  All|  |  |  |  |  |
+| BoardMusicComponent.h |  All|  |  |  |  |  |
+| MenuMusicSubsystem.cpp |  All|  |  |  |  |  |
+| MenuMusicSubsystem.h |  All|  |  |  |  |  |
+| MusicSettingsLibrary.cpp |  All|  |  |  |  |  |
+| MusicSettingsLibrary.h |  All|  |  |  |  |  |
+| GameSounds.cpp |  All|  |  |  |  |  |
+| GameSounds.h |  All|  |  |  |  |  |
 
 ### Core
 
@@ -221,10 +223,13 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | LobbyCharacterTest.cpp |  |  |  |  |  |  |
 | LobbyGameMode.cpp |  |  |  |  |  |  |
 | LobbyGameMode.h |  |  |  |  |  |  |
+| LobbyGameState.cpp |  |  |  |  |  |  |
+| LobbyGameState.h |  |  |  |  |  |  |
 | LobbyPlayerController.cpp |  |  |  |  |  |  |
 | LobbyPlayerController.h |  |  |  |  |  |  |
 | LobbyPlayerState.cpp |  |  |  |  |  |  |
 | LobbyPlayerState.h |  |  |  |  |  |  |
+| LobbyRoundsTest.cpp |  |  |  |  |  |  |
 | LobbySlab.cpp |  |  |  |  |  |  |
 | LobbySlab.h |  |  |  |  |  |  |
 | OnlineSessionSubsystem.cpp |  |  |  |  |  |  |
@@ -253,6 +258,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 |---|---|---|---|---|---|---|
 | ChaosCarnivalPlayerController.cpp |  |  |  |  | All |  |
 | ChaosCarnivalPlayerController.h |  |  |  |  | All |  |
+| ChaosCarnivalPlayerControllerSwap.cpp |  |  |  |  |  |  |
 | PlayerCharacterAnimComponent.cpp |  |  |  |  |  |  |
 | PlayerCharacterAnimComponent.h |  |  |  |  |  |  |
 
@@ -321,6 +327,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
+| FallingAnvil.cpp |  |  |  |  |  |  |
+| FallingAnvil.h |  |  |  |  |  |  |
 | TileManager.cpp |  | Touched |  |  | All |  |
 | TileManager.h |  |  |  |  | All |  |
 
@@ -345,21 +353,29 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
+| AnvilTileTest.cpp |  |  |  |  |  |  |
+| BoardMonsterTest.cpp |  |  |  |  |  |  |
 | BoardPathDirectionTest.cpp |  |  |  |  |  |  |
 | BoardPlayerCountTest.cpp |  |  |  |  |  |  |
 | BoardPortalTest.cpp |  |  |  |  | All |  |
 | BoardTileMovementTest.cpp |  |  |  |  | All |  |
+| ItemActionTest.cpp |  |  |  |  |  |  |
 | ItemTestBoard.h |  |  |  |  |  |  |
 | ItemUseTest.cpp |  |  |  |  |  |  |
+| JokerTileTest.cpp |  |  |  |  |  |  |
+| MinigameCountdownTest.cpp |  |  |  |  |  |  |
 | MinigameCurtainTest.cpp |  |  |  |  |  |  |
 | MinigameReadyPanelPIETest.cpp |  |  |  |  |  |  |
 | MinigameTileTest.cpp |  |  |  |  |  |  |
+| MinigameWatchersTest.cpp |  |  |  |  |  |  |
 | PlayerCharacterTest.cpp |  |  |  |  |  |  |
 | PlayerLeaveTest.cpp |  |  |  |  |  |  |
 | SabotageFeedbackTest.cpp |  |  |  |  |  |  |
 | ShopDistanceTest.cpp |  |  |  |  |  |  |
 | ShopTileTest.cpp |  |  |  |  |  |  |
 | SlotValueChoiceTest.cpp |  |  |  |  |  |  |
+| SuspensionTileTest.cpp |  |  |  |  |  |  |
+| SwapTileTest.cpp |  |  |  |  |  |  |
 | TrapEffectsTest.cpp |  |  |  |  |  |  |
 | TurnSystemKeyTester.cpp |  |  |  |  |  |  |
 | TurnSystemKeyTester.h |  |  |  |  |  |  |
@@ -457,6 +473,12 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
 | ci.yml |  |  |  |  | All |  |
+
+### scripts/audio
+
+| File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
+|---|---|---|---|---|---|---|
+| generate_rollercoaster_sounds.py |  |  |  |  |  |  |
 
 ### scripts/ci
 
