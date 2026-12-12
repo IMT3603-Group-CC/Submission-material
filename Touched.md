@@ -307,11 +307,11 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosShopCatalog.cpp |  |  |  |  |  |  |
-| ChaosShopCatalog.h |  |  |  |  |  |  |
+| ChaosShopCatalog.cpp |  |  |  |  | Most |  |
+| ChaosShopCatalog.h |  |  |  |  | Most |  |
 | ChaosShopTest.cpp |  |  |  |  |  |  |
-| ChaosShopWidget.cpp |  |  |  |  |  |  |
-| ChaosShopWidget.h |  |  |  |  |  |  |
+| ChaosShopWidget.cpp |  |  |  |  | Most |  |
+| ChaosShopWidget.h |  |  |  |  | Most |  |
 | ShopCamera.cpp |  |  |  |  |  |  |
 | ShopCamera.h |  |  |  |  |  |  |
 | ShopTile.cpp |  |  |  |  | Touched |  |
