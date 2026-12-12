@@ -339,7 +339,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | TurnManagerItems.cpp |  |  |  |  |  |  |
 | TurnManagerPlayers.cpp |  |  |  |  |  |  |
 | TurnManagerSlot.cpp |  | Half/Some |  |  |  |  |
-| TurnManagerTiles.cpp |  |  | Most |  | Most |  |
+| TurnManagerTiles.cpp |  |  | All |  | Some |  |
 
 ### TurnSystem/Testing
 
