@@ -86,8 +86,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| MicLoudnessComponent.cpp |  |  |  |  |  |  |
-| MicLoudnessComponent.h |  |  |  |  |  |  |
+| MicLoudnessComponent.cpp |  All|  |  |  |  |  |
+| MicLoudnessComponent.h |  All|  |  |  |  |  |
 
 ### Minigames
 
@@ -134,18 +134,18 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| RollercoasterCart.cpp |  |  |  |  |  |  |
-| RollercoasterCart.h |  |  |  |  |  |  |
-| RollercoasterMinigame.cpp |  |  |  |  |  |  |
-| RollercoasterMinigame.h |  |  |  |  |  |  |
-| RollercoasterPlayerComponent.cpp |  |  |  |  |  |  |
-| RollercoasterPlayerComponent.h |  |  |  |  |  |  |
-| RollercoasterScenery.cpp |  |  |  |  |  |  |
-| RollercoasterScenery.h |  |  |  |  |  |  |
-| RollercoasterTrack.cpp |  |  |  |  |  |  |
-| RollercoasterTrack.h |  |  |  |  |  |  |
-| RollercoasterWidget.cpp |  |  |  |  |  |  |
-| RollercoasterWidget.h |  |  |  |  |  |  |
+| RollercoasterCart.cpp |  All|  |  |  |  |  |
+| RollercoasterCart.h |  All|  |  |  |  |  |
+| RollercoasterMinigame.cpp |  All|  |  |  |  |  |
+| RollercoasterMinigame.h |  All|  |  |  |  |  |
+| RollercoasterPlayerComponent.cpp |  All|  |  |  |  |  |
+| RollercoasterPlayerComponent.h |  All|  |  |  |  |  |
+| RollercoasterScenery.cpp |  Half|  |  |  |  |  |
+| RollercoasterScenery.h |  Half|  |  |  |  |  |
+| RollercoasterTrack.cpp |  All|  |  |  |  |  |
+| RollercoasterTrack.h |  All|  |  |  |  |  |
+| RollercoasterWidget.cpp |  All|  |  |  |  |  |
+| RollercoasterWidget.h |  All|  |  |  |  |  |
 
 ### Minigames/SafeCracking
 
@@ -209,10 +209,10 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| SlotSymbolTypes.cpp |  |  |  |  |  |  |
-| SlotSymbolTypes.h |  |  |  |  |  |  |
-| slotMachineMechanic.cpp |  |  |  |  |  |  |
-| slotMachineMechanic.h |  | Touched |  |  |  |  |
+| SlotSymbolTypes.cpp |  Most|  |  |  |  |  |
+| SlotSymbolTypes.h |  Most|  |  |  |  |  |
+| slotMachineMechanic.cpp |  Most|  |  |  |  |  |
+| slotMachineMechanic.h |  Most| Touched |  |  |  |  |
 
 ### Multiplayer
 
@@ -249,8 +249,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | LobbySlabWidget.h |  |  |  |  |  |  |
 | LobbyWidget.cpp |  |  |  |  |  |  |
 | LobbyWidget.h |  |  |  |  |  |  |
-| MultiplayerButtonWidget.cpp |  |  |  |  |  |  |
-| MultiplayerButtonWidget.h |  |  |  |  |  |  |
+| MultiplayerButtonWidget.cpp |  Some|  |  |  |  |  |
+| MultiplayerButtonWidget.h |  Some|  |  |  |  |  |
 
 ### Player
 
@@ -306,8 +306,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnivalSettings.cpp |  | Some |  |  |  |  |
-| ChaosCarnivalSettings.h |  | Some |  |  |  |  |
+| ChaosCarnivalSettings.cpp |  Most| Some |  |  |  |  |
+| ChaosCarnivalSettings.h |  Most| Some |  |  |  |  |
 
 ### Shop
 
@@ -388,11 +388,11 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 |---|---|---|---|---|---|---|
 | CarnivalHudTypes.cpp |  | All |  |  |  |  |
 | CarnivalHudTypes.h |  | All |  |  |  |  |
-| CarnivalHudWidget.cpp |  | All |  |  |  |  |
-| CarnivalHudWidget.h |  | All |  |  |  |  |
+| CarnivalHudWidget.cpp |  Touched| All |  |  |  |  |
+| CarnivalHudWidget.h |  Touched| All |  |  |  |  |
 | CarnivalPalette.h |  |  |  |  |  |  |
-| ChaosCarnivalHUD.cpp |  |  |  |  |  |  |
-| ChaosCarnivalHUD.h |  |  |  |  |  |  |
+| ChaosCarnivalHUD.cpp |  Touched|  |  |  |  |  |
+| ChaosCarnivalHUD.h |  Touched|  |  |  |  |  |
 | ItemIcon.cpp |  |  |  |  |  |  |
 | ItemIcon.h |  |  |  |  |  |  |
 | PlayerCardWidget.cpp |  | All |  |  |  |  |
@@ -411,19 +411,19 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| MainMenuFlyover.cpp |  |  |  |  |  |  |
-| MainMenuFlyover.h |  |  |  |  |  |  |
-| MainMenuFlyoverTest.cpp |  |  |  |  |  |  |
-| MainMenuFlyoverTypes.cpp |  |  |  |  |  |  |
-| MainMenuFlyoverTypes.h |  |  |  |  |  |  |
-| MainMenuLayoutTest.cpp |  |  |  |  |  |  |
+| MainMenuFlyover.cpp |  All|  |  |  |  |  |
+| MainMenuFlyover.h |  All|  |  |  |  |  |
+| MainMenuFlyoverTest.cpp |  All|  |  |  |  |  |
+| MainMenuFlyoverTypes.cpp |  All |  |  |  |  |  |
+| MainMenuFlyoverTypes.h |  All|  |  |  |  |  |
+| MainMenuLayoutTest.cpp |  All|  |  |  |  |  |
 
 ### UI/Panels
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| HudPanelWidget.cpp |  | All |  |  |  |  |
-| HudPanelWidget.h |  | All |  |  |  |  |
+| HudPanelWidget.cpp |  Touched| All |  |  |  |  |
+| HudPanelWidget.h |  Touched| All |  |  |  |  |
 
 ### UI/Panels/Action
 
@@ -449,8 +449,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| PauseMenuWidget.cpp |  |  |  |  |  |  |
-| PauseMenuWidget.h |  |  |  |  |  |  |
+| PauseMenuWidget.cpp |  All|  |  |  |  |  |
+| PauseMenuWidget.h |  All|  |  |  |  |  |
 
 ### UI/SabotageFeed
 
@@ -478,7 +478,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| generate_rollercoaster_sounds.py |  |  |  |  |  |  |
+| generate_rollercoaster_sounds.py |  All|  |  |  |  |  |
 
 ### scripts/ci
 
@@ -490,7 +490,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| package-linux-from-windows.bat |  |  |  |  |  |  |
-| package-linux.sh |  |  |  |  |  |  |
-| package-mac.sh |  |  |  |  |  |  |
-| package-windows.bat |  |  |  |  |  |  |
+| package-linux-from-windows.bat |  All|  |  |  |  |  |
+| package-linux.sh |  All|  |  |  |  |  |
+| package-mac.sh |  All|  |  |  |  |  |
+| package-windows.bat |  All|  |  |  |  |  |
