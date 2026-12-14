@@ -336,8 +336,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| BoardPathTypes.cpp |  Some| Some/Half |  |  |  |  |
-| BoardPathTypes.h |  Some|  |  |  |  |  |
+| BoardPathTypes.cpp |  Some| Some/Half |  |  | Touched |  |
+| BoardPathTypes.h |  Some|  |  |  | Touched |  |
 | SlotChoiceTypes.cpp |  Some|  |  | Some | Some |  |
 | SlotChoiceTypes.h |  Some|  |  | Some |  |  |
 | TurnManager.cpp |  Touched|  | Half | Some | Touched |  |
