@@ -20,7 +20,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnival.Build.cs |  | Touched | | Some | Most | Touched |
+| ChaosCarnival.Build.cs |  | Touched | | Some | Most |  |
 | ShopTransactionComponent.cpp |  | Touched |  | Half | Some | Some |
 | ShopTransactionComponent.h |  | Touched |  | Half | Some | Some |
 
@@ -45,9 +45,9 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | ChaosCarnival.cpp |  |  |  |  | All |  |
 | ChaosCarnival.h |  |  |  |  | All |  |
 | ChaosCarnivalGameModeBase.cpp |  Half| Some |  | Touched | Some | Touched |
-| ChaosCarnivalGameModeBase.h |  Half| Some |  | Touched | Some | Touched |
-| ChaosCarnivalGameState.cpp |  Some| Most |  |  |  | Touched |
-| ChaosCarnivalGameState.h |  Some| Most |  |  |  | Touched |
+| ChaosCarnivalGameModeBase.h |  Half| Some |  | Touched | Some |  |
+| ChaosCarnivalGameState.cpp |  Some| Most |  |  |  |  |
+| ChaosCarnivalGameState.h |  Some| Most |  |  |  |  |
 
 ### Debug
 
@@ -62,25 +62,25 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| InventoryComponent.cpp |  |  |  | All |  | Touched |
-| InventoryComponent.h |  |  |  | All |  | Touched |
+| InventoryComponent.cpp |  |  |  | All |  |  |
+| InventoryComponent.h |  |  |  | All |  |  |
 
 ### Items
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ItemDefinition.cpp |  |  |  | All |  | Touched |
-| ItemDefinition.h |  |  |  | All |  | Touched |
-| ItemUseComponent.cpp |  |  |  | All |  | Touched |
-| ItemUseComponent.h |  |  |  | All |  | Touched |
+| ItemDefinition.cpp |  |  |  | All |  |  |
+| ItemDefinition.h |  |  |  | All |  |  |
+| ItemUseComponent.cpp |  |  |  | All |  |  |
+| ItemUseComponent.h |  |  |  | All |  |  |
 | TrapItemDefinition.cpp |  |  |  | All |  |  |
 | TrapItemDefinition.h |  |  |  | All |  |  |
 | UtilityItemDefinition.cpp |  |  |  | All |  |  |
 | UtilityItemDefinition.h |  |  |  | All |  |  |
 | WeaponItemDefinition.cpp |  |  |  | All |  |  |
 | WeaponItemDefinition.h |  |  |  | All |  |  |
-| ItemActionComponent.cpp |  |  |  | All |  | Touched |
-| ItemActionComponent.h |  |  |  | All |  | Touched |
+| ItemActionComponent.cpp |  |  |  | All |  |  |
+| ItemActionComponent.h |  |  |  | All |  |  |
 | TrapMarker.cpp |  |  |  | All |  |  |
 | TrapMarker.h |  |  |  | All |  |  |
 
@@ -205,7 +205,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 |---|---|---|---|---|---|---|
 | BoardPawnMovementComponent.cpp |  |  |  | Some | Most |  |
 | BoardPawnMovementComponent.h |  |  |  | Some | Most |  |
-| BoardPortalAnimation.cpp |  | Touched |  |  | All |  |
+| BoardPortalAnimation.cpp |  |  |  |  | All |  |
 
 ### Movement/SlotMachine
 
@@ -340,7 +340,7 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 |---|---|---|---|---|---|---|
 | BoardPathTypes.cpp |  Some| Half |  |  | Touched |  |
 | BoardPathTypes.h |  Some| Most |  |  | Touched |  |
-| SlotChoiceTypes.cpp |  Some| Half |  | Some | Some |  |
+| SlotChoiceTypes.cpp |  Some| Half |  | Some |  |  |
 | SlotChoiceTypes.h |  Some| Most |  | Some |  |  |
 | TurnManager.cpp |  Touched| Some | Half | Some | Touched |  |
 | TurnManager.h |  Touched| Some | Half | Some | Touched |  |
