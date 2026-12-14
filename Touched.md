@@ -107,8 +107,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | DuckShooter.h |  | Touched |  |  |  |  |
 | DuckShootingMinigame.cpp |  | Touched |  |  |  |  |
 | DuckShootingMinigame.h |  | Touched |  |  |  |  |
-| DuckTarget.cpp |  | Touched |  |  |  |  |
-| DuckTarget.h |  | Touched |  |  |  |  |
+| DuckTarget.cpp |  |  |  |  |  |  |
+| DuckTarget.h |  |  |  |  |  |  |
 
 ### Minigames/HighStriker
 
