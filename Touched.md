@@ -20,9 +20,9 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnival.Build.cs |  | Touched | |  |  |  |
-| ShopTransactionComponent.cpp |  | Touched |  |  |  |  |
-| ShopTransactionComponent.h |  | Touched |  |  |  |  |
+| ChaosCarnival.Build.cs |  | Touched | |  |  | Touched |
+| ShopTransactionComponent.cpp |  | Touched |  |  |  | Some |
+| ShopTransactionComponent.h |  | Touched |  |  |  | Some |
 
 
 ### Audio
@@ -35,17 +35,17 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | MenuMusicSubsystem.h |  All|  |  |  |  |  |
 | MusicSettingsLibrary.cpp |  All|  |  |  |  |  |
 | MusicSettingsLibrary.h |  All|  |  |  |  |  |
-| GameSounds.cpp |  |  |  |  |  |  |
-| GameSounds.h |  |  |  |  |  |  |
+| GameSounds.cpp |  |  |  |  |  | Touched |
+| GameSounds.h |  |  |  |  |  | Touched |
 
 ### Core
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnivalGameModeBase.cpp |  Half| Some |  |  |  |  |
-| ChaosCarnivalGameModeBase.h |  Half| Some |  |  |  |  |
-| ChaosCarnivalGameState.cpp |  Some| Half/Most |  |  |  |  |
-| ChaosCarnivalGameState.h |  Some| Half/Most |  |  |  |  |
+| ChaosCarnivalGameModeBase.cpp |  Half| Some |  |  |  | Touched |
+| ChaosCarnivalGameModeBase.h |  Half| Some |  |  |  | Touched |
+| ChaosCarnivalGameState.cpp |  Some| Half/Most |  |  |  | Touched |
+| ChaosCarnivalGameState.h |  Some| Half/Most |  |  |  | Touched |
 
 ### Debug
 
@@ -60,25 +60,25 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| InventoryComponent.cpp |  |  |  |  |  |  |
-| InventoryComponent.h |  |  |  |  |  |  |
+| InventoryComponent.cpp |  |  |  |  |  | Touched |
+| InventoryComponent.h |  |  |  |  |  | Touched |
 
 ### Items
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ItemDefinition.cpp |  |  |  |  |  |  |
-| ItemDefinition.h |  |  |  |  |  |  |
-| ItemUseComponent.cpp |  |  |  |  |  |  |
-| ItemUseComponent.h |  |  |  |  |  |  |
+| ItemDefinition.cpp |  |  |  |  |  | Touched |
+| ItemDefinition.h |  |  |  |  |  | Touched |
+| ItemUseComponent.cpp |  |  |  |  |  | Touched |
+| ItemUseComponent.h |  |  |  |  |  | Touched |
 | TrapItemDefinition.cpp |  |  |  |  |  |  |
 | TrapItemDefinition.h |  |  |  |  |  |  |
 | UtilityItemDefinition.cpp |  |  |  |  |  |  |
 | UtilityItemDefinition.h |  |  |  |  |  |  |
 | WeaponItemDefinition.cpp |  |  |  |  |  |  |
 | WeaponItemDefinition.h |  |  |  |  |  |  |
-| ItemActionComponent.cpp |  |  |  |  |  |  |
-| ItemActionComponent.h |  |  |  |  |  |  |
+| ItemActionComponent.cpp |  |  |  |  |  | Touched |
+| ItemActionComponent.h |  |  |  |  |  | Touched |
 | TrapMarker.cpp |  |  |  |  |  |  |
 | TrapMarker.h |  |  |  |  |  |  |
 
@@ -320,8 +320,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | ChaosShopWidget.h |  |  |  |  | Most |  |
 | ShopCamera.cpp |  |  |  |  |  |  |
 | ShopCamera.h |  |  |  |  |  |  |
-| ShopTile.cpp |  |  |  |  | Touched |  |
-| ShopTile.h |  |  |  |  | Touched |  |
+| ShopTile.cpp |  |  |  |  | Touched | Most |
+| ShopTile.h |  |  |  |  | Touched | Most |
 
 ### Tiles
 
