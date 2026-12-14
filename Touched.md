@@ -435,8 +435,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | ActionPanelWidget.h |  Touched| Most |  | Touched |  |  |
 | SlotChoiceButtonWidget.cpp |  | Most |  | Touched |  |  |
 | SlotChoiceButtonWidget.h |  | All |  |  |  |  |
-| SlotChoicePanelWidget.cpp |  Touched| Most |  |  |  |  |
-| SlotChoicePanelWidget.h |  Touched|  |  |  |  |  |
+| SlotChoicePanelWidget.cpp |  Touched| Most |  |  | Touched |  |
+| SlotChoicePanelWidget.h |  Touched|  |  |  | Touched |  |
 
 ### UI/Panels/PathDecision
 
