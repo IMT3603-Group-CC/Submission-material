@@ -20,9 +20,9 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnival.Build.cs |  | Touched | | Some |  | Touched |
-| ShopTransactionComponent.cpp |  | Touched |  | Half |  | Some |
-| ShopTransactionComponent.h |  | Touched |  | Half |  | Some |
+| ChaosCarnival.Build.cs |  | Touched | | Some | All  | Touched |
+| ShopTransactionComponent.cpp |  | Touched |  | Half | Some | Some |
+| ShopTransactionComponent.h |  | Touched |  | Half | Some | Some |
 
 
 ### Audio
@@ -94,10 +94,10 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
 | MinigameBase.cpp |  Touched| Some |  | Most |  |  |
-| MinigameBase.h |  Touched| Touched | Some | Most |  |  |
-| MinigameManager.cpp |  Touched|  | Some | Most |  |  |
+| MinigameBase.h |  Touched| Touched | Some | Most | Touched |  |
+| MinigameManager.cpp |  Touched|  | Some | Most | Touched |  |
 | MinigameManager.h |  Touched|  | Some | Most |  |  |
-| MinigameTypes.h |  |  |  | Most |  |  |
+| MinigameTypes.h |  |  |  | Most | Some |  |
 
 ### Minigames/DuckShooting
 
@@ -256,9 +256,9 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnivalPlayerController.cpp |  Touched|  | Some | Touched | All |  |
+| ChaosCarnivalPlayerController.cpp |  Touched|  | Some | Touched | Half |  |
 | ChaosCarnivalPlayerController.h |  Touched|  | Some | Touched | All |  |
-| ChaosCarnivalPlayerControllerSwap.cpp |  |  |  |  |  |  |
+| ChaosCarnivalPlayerControllerSwap.cpp |  |  |  |  | All |  |
 | PlayerCharacterAnimComponent.cpp |  |  |  | All |  |  |
 | PlayerCharacterAnimComponent.h |  |  |  | All |  |  |
 
@@ -283,8 +283,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| ChaosCarnivalPlayerState.cpp |  | Some | Touched | Most |  |  |
-| ChaosCarnivalPlayerState.h |  | Some/Half | Touched | Some |  |  |
+| ChaosCarnivalPlayerState.cpp |  | Some | Touched | Most | Touched |  |
+| ChaosCarnivalPlayerState.h |  | Some/Half | Touched | Some | Touched |  |
 
 ### Player/PlayerStatus
 
@@ -299,8 +299,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 |---|---|---|---|---|---|---|
 | EndShowSubsystem.cpp |  |  | Most | Some |  |  |
 | EndShowSubsystem.h |  |  | Most | Some |  |  |
-| MatchWinnerLibrary.cpp |  |  | Half | Half |  |  |
-| MatchWinnerLibrary.h |  |  | Half | Half |  |  |
+| MatchWinnerLibrary.cpp |  |  | Half | Half | Touched |  |
+| MatchWinnerLibrary.h |  |  | Half | Half | Touched |  |
 
 ### Settings
 
@@ -315,20 +315,20 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 |---|---|---|---|---|---|---|
 | ChaosShopCatalog.cpp |  |  |  | Most | Most |  |
 | ChaosShopCatalog.h |  |  |  | Touched | Most |  |
-| ChaosShopTest.cpp |  |  |  | Half |  |  |
+| ChaosShopTest.cpp |  |  |  | Half | Half |  |
 | ChaosShopWidget.cpp |  |  |  | Some | Most |  |
 | ChaosShopWidget.h |  |  |  | Some | Most |  |
 | ShopCamera.cpp |  |  |  | All |  |  |
 | ShopCamera.h |  |  |  | All |  |  |
-| ShopTile.cpp |  |  |  | Some | Touched | Most |
-| ShopTile.h |  |  |  | Some | Touched | Most |
+| ShopTile.cpp |  |  |  | Some | Some | Most |
+| ShopTile.h |  |  |  | Some | Some | Most |
 
 ### Tiles
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| FallingAnvil.cpp |  |  |  |  |  |  |
-| FallingAnvil.h |  |  |  |  |  |  |
+| FallingAnvil.cpp |  |  |  |  | All |  |
+| FallingAnvil.h |  |  |  |  | All |  |
 | TileManager.cpp |  | Touched |  | Touched | All |  |
 | TileManager.h |  |  |  |  | All |  |
 
@@ -338,12 +338,12 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 |---|---|---|---|---|---|---|
 | BoardPathTypes.cpp |  Some| Some/Half |  |  |  |  |
 | BoardPathTypes.h |  Some|  |  |  |  |  |
-| SlotChoiceTypes.cpp |  Some|  |  | Some |  |  |
+| SlotChoiceTypes.cpp |  Some|  |  | Some | Some |  |
 | SlotChoiceTypes.h |  Some|  |  | Some |  |  |
-| TurnManager.cpp |  Touched|  | Half | Some |  |  |
-| TurnManager.h |  Touched|  | Half | Some |  |  |
-| TurnManagerBoardMovement.cpp |  |  | Touched | Touched |  |  |
-| TurnManagerItemEffects.cpp |  |  |  | Most |  |  |
+| TurnManager.cpp |  Touched|  | Half | Some | Touched |  |
+| TurnManager.h |  Touched|  | Half | Some | Touched |  |
+| TurnManagerBoardMovement.cpp |  | Most | Touched | Touched | Some |  |
+| TurnManagerItemEffects.cpp |  |  |  | Most | Touched |  |
 | TurnManagerItems.cpp |  |  | Some | Half |  |  |
 | TurnManagerPlayers.cpp |  Some|  | Some | Some |  |  |
 | TurnManagerSlot.cpp |  | Half/Some | Some | Some |  |  |
@@ -354,28 +354,28 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
 | AnvilTileTest.cpp |  |  |  |  |  |  |
-| BoardMonsterTest.cpp |  |  |  |  |  |  |
+| BoardMonsterTest.cpp |  |  |  |  | All |  |
 | BoardPathDirectionTest.cpp |  |  |  |  |  |  |
-| BoardPlayerCountTest.cpp |  |  |  |  |  |  |
+| BoardPlayerCountTest.cpp |  |  |  |  | All |  |
 | BoardPortalTest.cpp |  |  |  |  | All |  |
 | BoardTileMovementTest.cpp |  |  |  |  | All |  |
 | ItemActionTest.cpp |  |  |  | All |  |  |
 | ItemTestBoard.h |  |  |  | All |  |  |
 | ItemUseTest.cpp |  |  |  | All |  |  |
-| JokerTileTest.cpp |  |  |  |  |  |  |
+| JokerTileTest.cpp |  |  |  |  | Touched |  |
 | MinigameCountdownTest.cpp |  |  |  |  |  |  |
 | MinigameCurtainTest.cpp |  |  |  | All |  |  |
-| MinigameReadyPanelPIETest.cpp |  |  |  |  |  |  |
-| MinigameTileTest.cpp |  All|  |  |  |  |  |
+| MinigameReadyPanelPIETest.cpp |  |  |  |  | All |  |
+| MinigameTileTest.cpp |  All|  |  |  | Touched |  |
 | MinigameWatchersTest.cpp |  |  |  |  |  |  |
 | PlayerCharacterTest.cpp |  |  |  | All |  |  |
 | PlayerLeaveTest.cpp |  All|  |  |  |  |  |
-| SabotageFeedbackTest.cpp |  |  |  | Most |  |  |
+| SabotageFeedbackTest.cpp |  |  |  | Most | Some |  |
 | ShopDistanceTest.cpp |  All|  |  |  |  |  |
 | ShopTileTest.cpp |  |  |  | Half |  |  |
-| SlotValueChoiceTest.cpp |  Some|  |  |  |  |  |
-| SuspensionTileTest.cpp |  |  |  |  |  |  |
-| SwapTileTest.cpp |  |  |  |  |  |  |
+| SlotValueChoiceTest.cpp |  Some|  |  |  | Touched |  |
+| SuspensionTileTest.cpp |  |  |  |  | All |  |
+| SwapTileTest.cpp |  |  |  |  |  | All |
 | TrapEffectsTest.cpp |  |  |  | All |  |  |
 | TurnSystemKeyTester.cpp |  |  | Most | Touched |  |  |
 | TurnSystemKeyTester.h |  |  | Most | Touched |  |  |
@@ -391,14 +391,16 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 | CarnivalHudWidget.cpp |  Touched| All |  |  |  |  |
 | CarnivalHudWidget.h |  | All |  |  |  |  |
 | CarnivalPalette.h |  |  | Some |  |  |  |
-| ChaosCarnivalHUD.cpp |  Touched|  | Touched | Some |  |  |
-| ChaosCarnivalHUD.h |  Touched|  | Touched | Some |  |  |
+| ChaosCarnivalHUD.cpp |  Touched|  | Touched | Some | Touched |  |
+| ChaosCarnivalHUD.h |  Touched|  | Touched | Some | Touched |  |
 | ItemIcon.cpp |  |  |  | All |  |  |
 | ItemIcon.h |  |  |  | All |  |  |
 | PlayerCardWidget.cpp |  | All |  |  |  |  |
 | PlayerCardWidget.h |  | All |  |  |  |  |
 | ResultWidget.cpp |  |  |  |  | All |  |
 | ResultWidget.h |  |  |  |  | All |  |
+| SwapPlayerWidget.cpp |  |  |  |  | All |  |
+| SwapPlayerWidget.h |  |  |  |  | All |  |
 
 ### UI/ItemUse
 
@@ -456,8 +458,8 @@ Paths are relative to `Source/ChaosCarnival/` unless stated otherwise.
 
 | File | Frikk | Arpit | Bjørn Ivar | Simen | Mahmoud | Eyob |
 |---|---|---|---|---|---|---|
-| SabotageFeedWidget.cpp |  |  |  | Most |  |  |
-| SabotageFeedWidget.h |  |  |  | Most |  |  |
+| SabotageFeedWidget.cpp |  |  |  | Most | Touched |  |
+| SabotageFeedWidget.h |  |  |  | Most | Touched |  |
 
 ### UI/TentCurtain
 
